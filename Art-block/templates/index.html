@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel ="icon" type="image/x-icon" href="{{url_for('static',filename='pallette.webp')}}">
+    <link href="https://fonts.cdnfonts.com/css/hello-bonia-serif" rel="stylesheet">
+    <link href="https://fonts.cdnfonts.com/css/wiltona-brush" rel="stylesheet">
+                        
+                
+    <title>Art-Block</title>
+</head>
+<style>
+    body{
+        margin: 0px;
+        background-color: #3E4B8E;
+        font-family: 'Hello Bonia Serif', sans-serif;
+        display: flex;
+        justify-content: center;
+        align-items: center;               
+    }
+
+    #container{
+        text-align: center;
+        background-color: #A6BCC9;
+        border-radius: 10px 10px;
+        height: 84.5vh;
+        width: 95vw;
+        margin: 20px;
+        border: 1rem outset #F6E0B6;
+        box-shadow: 0 0 0 0.5rem #3D1534;
+        padding-top: 5vh;
+    }
+
+    #header {
+        color: #3D1534;
+        font-size: 4vh;
+        line-height: 0.75vh;
+
+    }
+
+    #subtitle {
+        font-family: 'Wiltona Brush', sans-serif;                         
+        font-size: 7vh;
+    }
+
+    #results{
+        display: flex;
+        justify-content: space-evenly;
+        padding-top: 5vh;
+        padding-bottom: 6vh;
+    }
+
+
+    .resultBox{
+        height: 35vh;
+        width:40vw;
+        background-color: #F6E0B6;
+        border: 1rem outset #3E4B8E;
+        box-shadow:0 0 0 0.5rem #3D1534;
+        font-size: 4vh;
+        color: #3E4B8E;
+        line-height: 1vh;
+    }
+
+    #container button{
+        height: 12vh;
+        width: 45vh;
+        font-family: 'Hello Bonia Serif', sans-serif;
+        text-decoration: none;
+        background-color: #3E4B8E;
+        border: 0.5rem outset #F6E0B6;
+        box-shadow: 0 0 0 0.5rem #3D1534;
+        color: #A6BCC9;
+        font-size: 4.5vh;
+    }
+
+    #generator:hover{
+        filter:brightness(125%);
+    }
+
+
+</style>
+<body>
+    <div id="container">
+        <div id="header">
+            <h1 id="title">Art-Block</h1>
+            <h2 id="subtitle">The artist's subject generator!</h2>
+        </div>
+        <div id="results">
+
+            <div id="item" class="resultBox">
+                <p class="boxHeader"> Item </p>
+            </div>
+
+            <div id="colours" class="resultBox">
+                <p class="boxHeader"> Palette </p>
+            </div>
+        </div>
+        <button id="generator">Generate Ideas</button>
+    </div>
+
+</body>
+</html>
